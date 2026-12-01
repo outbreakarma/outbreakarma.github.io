@@ -6,13 +6,13 @@
  "description": "Project Outbreak aims to enhance the Zombie experience in Arma Reforger. It includes various Zombie archetypes (slow, fast, crawling), animations, and ways to customize Zombie health and damage.\n\n\nPlace them directly through Game Master or use ambient populations and directed waves to shape an entire scenario.\n\n\n\n\nCredits and third-party licences:\n- Special thanks and credits to microplastic9000, this mod adapts Zombie Hive for Outbreak as well as the audio spatial fix under APL. A huge thank you also goes to AlienBallien (BallienCreatures) for  native creature ragdoll approach, extremely helpful for custom creatures in this mod and was used under APL.\n- Several attack and tackling animations come from Yummy Games, as well as sounds (https://www.fab.com/listings/f5e4fd19-febd-43b1-8799-b6c4c8f1f23b). Feral movement also uses Crawling Ghoul Anims (https://www.fab.com/listings/9e96b3f7-30ca-4221-a2eb-2bd46146b286) by RamsterZ. \n- Zombies Pack V4, Zombie Male AAB, Giant Zombie (Nephilim) and Decayed Zombie B by Studio New Punch, from Fab, used under the Fab Standard License. Modified and rigged for Arma Reforger.\n- Zombie Female: Nurse (the Nightingale), Crawling Ghoul Anims and RamsterZ Free Anims Volume 1 by RamsterZ, from Fab, used under their Fab licences\n- Spear animations: Cool Throwing Combat Animations by Bacengdu, from Fab, used under the Fab Standard License.\n\n\n\nRequires Creature Melee AI. Original Project Outbreak content is released under the Arma Public License (APL). Incorporated assets remain under the Fab Standard License.\n\nFor questions, join the Discord Server: \nhttps://discord.gg/JumfhFujRF\n\nTitle Screenshot by redeye.vol2\n\n\nSpecial thanks to ChuckyDUECE22 for contributing the Game Master spawn menu and resource browser filtering fix.",
  "license": "Arma Public License (APL)",
  "rating": 0.96,
- "ratingCount": 113,
- "version": "2.4.41",
- "sizeBytes": 209378424,
+ "ratingCount": 114,
+ "version": "2.4.42",
+ "sizeBytes": 209382005,
  "gameVersion": "1.9.0.42",
  "createdAt": "2026-08-30T18:23:05.000Z",
- "updatedAt": "2026-11-27T17:09:32.000Z",
- "downloads": 58568,
+ "updatedAt": "2026-12-01T13:28:42.000Z",
+ "downloads": 58908,
  "tags": [
   "CHARACTERS",
   "INFECTION",
@@ -31,6 +31,12 @@
   }
  ],
  "versions": [
+  {
+   "version": "2.4.42",
+   "gameVersion": "1.9.0.42",
+   "createdAt": "2026-12-01T13:27:58.000Z",
+   "size": 209382005
+  },
   {
    "version": "2.4.41",
    "gameVersion": "1.9.0.42",
@@ -84,15 +90,9 @@
    "gameVersion": "1.9.0.37",
    "createdAt": "2026-11-18T00:00:04.000Z",
    "size": 209366514
-  },
-  {
-   "version": "2.4.32",
-   "gameVersion": "1.9.0.37",
-   "createdAt": "2026-11-17T21:23:03.000Z",
-   "size": 209366402
   }
  ],
- "changelog": "2.4.41\n- Fixed pinned and pounced players getting stuck unable to stand up or move on Arma Reforger 1.9.0.42.\n- Added automatic control-lock recovery when returning to your character from Game Master so stray movement, weapon, or view locks clear cleanly.\n- Expanded Safe Zone sweeps so standalone big creatures (Titans, Nephilims, Abominations, Fungal Colossus, Insectoids, etc.) are also cleared instead of walking into or camping Safe Zones.\n- Needs Creature Melee AI 1.8.40 or newer.",
+ "changelog": "2.4.42\n- Fixed the seated pose playing during corpse feeding, including the handoff from reanimation.\n- Fixed a movement lock that could keep players prone after escaping a Sprinter leap-tackle pin.\n- Fixed Zombie Girl's torso disappearing after chest damage.\n- Feeding zombies stay upright on pitched roofs and stop biting when a sliding body moves out of reach.\n- Needs Creature Melee AI 1.8.40 or newer.",
  "preview": "https://ar-gcp-cdn.bistudio.com/image/2acf/50af531c77fb7b5f21ca79df26665c5a3e9f10ff3b0c4d08f6876c6370b0/158082.jpg",
  "previewThumbs": [
   "https://ar-gcp-cdn.bistudio.com/image/4cca/713c0a0d13d35c848872dd5398d4de1a8324f8931ead8fd865d03c85c843/86448.jpg",
