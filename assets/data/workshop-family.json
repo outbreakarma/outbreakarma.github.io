@@ -13,7 +13,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 30793,
+  "downloads": 31069,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 17959,
+  "downloads": 17999,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 9639,
+  "downloads": 9664,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -333,7 +333,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 15292,
+  "downloads": 15533,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 18934,
+  "downloads": 19173,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 3958,
+  "downloads": 4019,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -704,16 +704,16 @@
   "name": "Everdead Creatures",
   "author": "Project Outbreak",
   "summary": "Optional territorial creature director for Project Outbreak Everdead. Brings biome-matched Creature Melee AI creatures onto vanilla Everon.",
-  "description": "Everdead Creatures brings optional Creature Melee AI creature add-ons to Project Outbreak Everdead as regional ecosystems across Everon while Everdead's infected stay active everywhere.\n\nHOW IT WORKS\n- Load Project Outbreak Everdead and Everdead Creatures alongside whichever optional Creature Melee AI packs you choose.\n- All 85 Everon bases map cleanly across 6 habitats: Frontier (offshore islands & initial beachheads), Mycelial (ponds & forests), Sky-Rift (relays & beacons), Scrap-Forge (quarry & airfields), Bastion (military strongpoints), and Quarantine (towns & harbours).\n\nREQUIREMENTS\nCreature Melee AI, Project Outbreak, Project Outbreak: Infection, REAPER_RHIB and Project Outbreak Everdead.",
+  "description": "Everdead Creatures brings optional Creature Melee AI creature add-ons to Project Outbreak Everdead as regional ecosystems across Everon while Everdead's infected stay active everywhere.\n\nHOW IT WORKS\n- Load Project Outbreak Everdead and Everdead Creatures alongside whichever optional Creature Melee AI packs you choose.\n- All 85 Everon bases map cleanly across 6 habitats: Frontier (offshore islands & initial beachheads), Mycelial (ponds & forests), Sky-Rift (relays & beacons), Scrap-Forge (rare Orcs at Quarry, Airbase & Shooting Range), Bastion (military strongpoints), and Quarantine (towns, harbours & coastal villages).\n- With the optional Teuthisan pack, Teuthisans wait in Everon's spruce woods: one may climb into a stand near a player walking through the forest, at most two at a time, never near a MOB.\n- With the optional Lumenkin pack, a Lumenkin Spire may rarely spawn strictly at night (max 1 active across Everon at a time).\n\nREQUIREMENTS\nCreature Melee AI, Project Outbreak, Project Outbreak: Infection, REAPER_RHIB and Project Outbreak Everdead.",
   "license": "Arma Public License (APL)",
   "rating": 1,
   "ratingCount": 3,
-  "version": "0.1.11",
-  "sizeBytes": 31542,
+  "version": "0.1.12",
+  "sizeBytes": 32238,
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T22:12:29.000Z",
-  "updatedAt": "2026-11-27T17:20:06.000Z",
-  "downloads": 3341,
+  "updatedAt": "2026-12-03T01:07:48.000Z",
+  "downloads": 3467,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -750,6 +750,12 @@
    }
   ],
   "versions": [
+   {
+    "version": "0.1.12",
+    "gameVersion": "1.9.0.42",
+    "createdAt": "2026-12-03T01:07:20.000Z",
+    "size": 32238
+   },
    {
     "version": "0.1.11",
     "gameVersion": "1.9.0.42",
@@ -803,15 +809,9 @@
     "gameVersion": "1.9.0.37",
     "createdAt": "2026-11-17T14:53:40.000Z",
     "size": 19450
-   },
-   {
-    "version": "0.1.2",
-    "gameVersion": "1.9.0.37",
-    "createdAt": "2026-11-16T21:09:01.000Z",
-    "size": 19389
    }
   ],
-  "changelog": "0.1.11\n- Fixed big creatures from destroyed mass graves, newly captured districts, and roaming spawns lingering around active US spawns and refuges indefinitely.\n- Retired grave survivors, captured-base leftovers, and spawn-camping roamers now despawn cleanly instead of waiting around player spawns.",
+  "changelog": "0.1.12\n- Toned down automated Eyekin Spires across Everon to a shared cap of at most 2 active map-wide, with lower spawn odds (18% standard, 25% at apex sites) and 7-minute global / 10-minute per-base cooldowns.\n- Capped airborne Eyekin bird flocks map-wide to at most 4 birds active (1-2 per flock) at lower spawn odds.\n- Stopped extra Eyekin squads from stacking at districts or graves that already have an active Eyekin Spire, and lowered automated Sky-Rift / Quarantine Eyekin squad and warden spawn rates.",
   "preview": "https://ar-gcp-cdn.bistudio.com/image/3063/72eb090112436cef96e7028126c38417350f0c46e44af896a09beb148dac/366411.jpg",
   "previewThumbs": [
    "https://ar-gcp-cdn.bistudio.com/image/4906/969dabbb8fa51c5c6ed21b91c0bf6e0a0e7b7d342ac66161d66c89f94d74/154405.jpg",
@@ -836,7 +836,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T20:52:37.000Z",
   "updatedAt": "2026-11-16T18:48:48.000Z",
-  "downloads": 351,
+  "downloads": 355,
   "tags": [
    "DEADGOGLAND",
    "GOGLAND",
@@ -930,12 +930,12 @@
   "license": "Arma Public License (APL)",
   "rating": 0,
   "ratingCount": 0,
-  "version": "0.2.1",
-  "sizeBytes": 21543,
+  "version": "0.2.2",
+  "sizeBytes": 22325,
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T00:27:06.000Z",
-  "updatedAt": "2026-11-27T17:26:56.000Z",
-  "downloads": 267,
+  "updatedAt": "2026-12-03T01:11:36.000Z",
+  "downloads": 272,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -978,6 +978,12 @@
   ],
   "versions": [
    {
+    "version": "0.2.2",
+    "gameVersion": "1.9.0.42",
+    "createdAt": "2026-12-03T01:11:04.000Z",
+    "size": 22325
+   },
+   {
     "version": "0.2.1",
     "gameVersion": "1.9.0.42",
     "createdAt": "2026-11-27T17:26:54.000Z",
@@ -1002,7 +1008,7 @@
     "size": 18972
    }
   ],
-  "changelog": "0.2.1\n- Fixed big creatures from destroyed mass graves, newly captured districts, and roaming spawns lingering around active US spawns and refuges indefinitely.\n- Sky-Rift mass graves and districts can now raise an Eyekin Spire (requires an AlienCreature build with the Eyekin Spire and a compatible Creature Melee AI build).",
+  "changelog": "0.2.2\n- Toned down automated Eyekin Spires across Gogland to a shared cap of at most 2 active map-wide, with lower spawn odds (18% standard, 25% at apex sites) and 7-minute global / 10-minute per-base cooldowns.\n- Capped airborne Eyekin bird flocks map-wide to at most 4 birds active (1-2 per flock) at lower spawn odds.\n- Stopped extra Eyekin squads from stacking at districts or graves that already have an active Eyekin Spire, and lowered automated Sky-Rift Eyekin squad and warden spawn rates.",
   "preview": "https://ar-gcp-cdn.bistudio.com/image/eb63/2a37c842143b15a492aa192b6fb4c05d51068953582a03c63d6346d23dda/266978.jpg",
   "previewThumbs": [
    "https://ar-gcp-cdn.bistudio.com/image/632c/c63adad6bb7c8a8aad11c2e1db480e4da83013cec00952317363a630b638/105400.jpg",
@@ -1027,7 +1033,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T00:46:02.000Z",
   "updatedAt": "2026-11-16T21:10:53.000Z",
-  "downloads": 492,
+  "downloads": 498,
   "tags": [
    "DEADBORDER",
    "MULTIPLAYER",
@@ -1136,12 +1142,12 @@
   "license": "Arma Public License (APL)",
   "rating": 0,
   "ratingCount": 0,
-  "version": "0.1.1",
-  "sizeBytes": 21275,
+  "version": "0.1.2",
+  "sizeBytes": 22067,
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-14T07:56:56.000Z",
-  "updatedAt": "2026-11-27T17:31:47.000Z",
-  "downloads": 39,
+  "updatedAt": "2026-12-03T01:15:04.000Z",
+  "downloads": 41,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1199,6 +1205,12 @@
   ],
   "versions": [
    {
+    "version": "0.1.2",
+    "gameVersion": "1.9.0.42",
+    "createdAt": "2026-12-03T01:14:25.000Z",
+    "size": 22067
+   },
+   {
     "version": "0.1.1",
     "gameVersion": "1.9.0.42",
     "createdAt": "2026-11-27T17:31:45.000Z",
@@ -1211,7 +1223,7 @@
     "size": 18966
    }
   ],
-  "changelog": "0.1.1\n- Fixed big creatures from destroyed mass graves, newly captured districts, and roaming spawns lingering around active US spawns and refuges indefinitely.\n- Sky-Rift mass graves and districts can now raise an Eyekin Spire (requires an AlienCreature build with the Eyekin Spire and a compatible Creature Melee AI build).",
+  "changelog": "0.1.2\n- Toned down automated Eyekin Spires across Texas Border to a shared cap of at most 2 active map-wide, with lower spawn odds (18% standard, 25% at apex sites) and 7-minute global / 10-minute per-base cooldowns.\n- Capped airborne Eyekin bird flocks map-wide to at most 4 birds active (1-2 per flock) at lower spawn odds.\n- Stopped extra Eyekin squads from stacking at districts or graves that already have an active Eyekin Spire, and lowered automated Sky-Rift Eyekin squad and warden spawn rates.",
   "preview": "https://ar-gcp-cdn.bistudio.com/image/b706/709b26d93babe8e8997b07c88647bca9c771d7bcf517ad7c234e7d0a426e/365855.jpg",
   "previewThumbs": [
    "https://ar-gcp-cdn.bistudio.com/image/3038/8438c4aab490e79b0b69a799c6bbf2d40f356bdc7afb1028cc5e6729aaee/146209.jpg",
@@ -1260,7 +1272,7 @@
    {
     "id": "5B02128D896F7DE8",
     "name": "WCS_Stryker",
-    "version": "9.0.2"
+    "version": "9.1.0"
    },
    {
     "id": "5D0551624969C92E",
@@ -1345,7 +1357,7 @@
    {
     "id": "61C74A8B647617DA",
     "name": "WCS_Attachments",
-    "version": "9.1.0"
+    "version": "9.1.1"
    },
    {
     "id": "6209E38AB237098E",
@@ -1365,7 +1377,7 @@
    {
     "id": "6273146ADFE8241D",
     "name": "WCS_AH-6M",
-    "version": "9.0.3"
+    "version": "9.1.0"
    },
    {
     "id": "6276E6E3CC97A22B",
@@ -1375,7 +1387,7 @@
    {
     "id": "629B2BA37EFFD577",
     "name": "WCS_Armaments",
-    "version": "9.1.1"
+    "version": "9.1.2"
    },
    {
     "id": "62A668F513428630",
@@ -1465,7 +1477,7 @@
    {
     "id": "65CF7AE8574E06D2",
     "name": "WCS_Weapons",
-    "version": "9.1.1"
+    "version": "9.1.2"
    },
    {
     "id": "65DACC64CE785B6C",
@@ -1633,7 +1645,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-08T02:57:35.000Z",
   "updatedAt": "2026-11-16T18:45:50.000Z",
-  "downloads": 2054,
+  "downloads": 2060,
   "tags": [
    "GLENWOOD",
    "LIGHT",
@@ -1741,17 +1753,17 @@
   "id": "0B4FB11C2012DC01",
   "name": "Deadwood Creatures",
   "author": "Project Outbreak",
-  "summary": "Optional creature-pack director for Project Outbreak Deadwood Lite. Dynamically spawns mounted Creature Melee AI packs across Glenwood mass graves.",
-  "description": "Deadwood Creatures weaves optional Creature Melee AI packs into Project Outbreak Deadwood Lite without making any creature pack a forced download.\n\nHOW IT WORKS\n- Load Project Outbreak Deadwood Lite and Deadwood Creatures on your server, plus whichever Creature Melee AI monster add-ons your server chooses to mount.\n- At mission start, Deadwood Creatures detects which creature add-ons are loaded and matches them to Glenwood's biomes, night cycle, and frontline sieges.\n- Forest and rural mass graves can sprout fungal spires and spore packs; town nests and night counter-sieges attract nocturnal flocks, heavy warbeasts, armored walkers, and rare valley-wide apex encounters announced over radio.\n- Respects Deadwood Lite's server FPS governor and cleans up abandoned creatures when squads leave an uncontested sector.\n\nREQUIREMENTS\nCreature Melee AI, Project Outbreak, and Project Outbreak Deadwood Lite (0.1.23 or newer).\n\nLICENCE\nArma Public License (APL). Optional creature add-ons are referenced dynamically at runtime and keep their own licences.",
+  "summary": "Optional territorial creature-pack director for Project Outbreak Deadwood Lite. Brings biome-matched Creature Melee AI ecosystems and skyborne Eyekin roosts to Glenwood.",
+  "description": "Deadwood Creatures weaves optional Creature Melee AI packs into Project Outbreak Deadwood Lite as coherent regional ecosystems while keeping zombies active everywhere across the valley and forcing zero extra required downloads.\n\nHOW IT WORKS\n- Load Project Outbreak Deadwood Lite and Deadwood Creatures on your server, plus whichever Creature Melee AI monster add-ons your server chooses to mount.\n- Every sector in Glenwood belongs to a recognizable biome territory: grounded zombie frontier buffers near MOB 1 and MOB 2, spore-choked Mycelial Deepwoods, high-altitude Eyekin Sky-Rifts and airfield roosts, Grimdark Scrap-Forge yards and mine mouths, armored Warbeast military bastions, and Quarantine urban blocks.\n- Approaching an uncaptured territory reveals standing biome life alongside the infected horde, including airborne Eyekin flocks circling high over runways, towers, and alpine domes.\n- Mass graves, frontline border skirmishes, and night counter-sieges draw from the local or attacking neighbor territory, escalating from scout packs and wardens up to rare regional apex bosses.\n- Respects Deadwood Lite's server FPS governor and cleans up far creatures when squads leave an uncontested sector or capture a base.\n\nREQUIREMENTS\nCreature Melee AI, Project Outbreak, and Project Outbreak Deadwood Lite (0.1.25 or newer).\n\nLICENCE\nArma Public License (APL). Optional creature add-ons are referenced dynamically at runtime and keep their own licences.",
   "license": "Arma Public License (APL)",
   "rating": 0,
   "ratingCount": 0,
-  "version": "0.2.1",
-  "sizeBytes": 21023,
+  "version": "0.2.2",
+  "sizeBytes": 21815,
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-11T02:39:49.000Z",
-  "updatedAt": "2026-11-27T17:22:45.000Z",
-  "downloads": 307,
+  "updatedAt": "2026-12-02T22:48:18.000Z",
+  "downloads": 311,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1789,6 +1801,12 @@
   ],
   "versions": [
    {
+    "version": "0.2.2",
+    "gameVersion": "1.9.0.42",
+    "createdAt": "2026-12-02T22:47:45.000Z",
+    "size": 21815
+   },
+   {
     "version": "0.2.1",
     "gameVersion": "1.9.0.42",
     "createdAt": "2026-11-27T17:22:44.000Z",
@@ -1819,7 +1837,7 @@
     "size": 5618
    }
   ],
-  "changelog": "0.2.1\n- Fixed big creatures from destroyed mass graves, newly captured districts, and roaming spawns lingering around active US spawns and refuges indefinitely.\n- Sky-Rift mass graves and districts can now raise an Eyekin Spire (requires an AlienCreature build with the Eyekin Spire and a compatible Creature Melee AI build).",
+  "changelog": "0.2.2\n- Toned down automated Eyekin Spires across Glenwood to a shared cap of at most 2 active map-wide, with lower spawn odds (18% standard, 25% at apex sites) and 7-minute global / 10-minute per-base cooldowns.\n- Capped airborne Eyekin bird flocks map-wide to at most 4 birds active (1-2 per flock) at lower spawn odds.\n- Stopped extra Eyekin squads from stacking at districts or graves that already have an active Eyekin Spire, and lowered automated Sky-Rift Eyekin squad and warden spawn rates.",
   "preview": "https://ar-gcp-cdn.bistudio.com/image/f2fa/45e251e3d74991c12520e4fb3bfa43c1594535ba666c02f638c53705f9a3/317505.jpg",
   "previewThumbs": [
    "https://ar-gcp-cdn.bistudio.com/image/b469/6c8fdaccbbdd44ea4093b8c068b9fb468a861896a246ed7ad9c3427ea199/128442.jpg",
@@ -1844,7 +1862,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T16:56:25.000Z",
   "updatedAt": "2026-11-06T16:31:10.000Z",
-  "downloads": 856,
+  "downloads": 858,
   "tags": [
    "AI",
    "BOSS",
@@ -1934,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 6580,
+  "downloads": 6765,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2037,16 +2055,16 @@
   "name": "Eyekin",
   "author": "Project Outbreak",
   "summary": "Pale, one-eyed organisms strike with claws and charged eye beams. A many-eyed Titan towers over settlements, while the winged form hunts from above and carries people away.",
-  "description": "Eyekin are pale humanoid organisms dominated by a single enlarged eye. Their origin is unknown. Individuals differ in size and iris colour. At close range they use rapid claw strikes; larger individuals can discharge a visibly charged eye beam with an explosive impact. Solid cover blocks the beam.\n\n\nThe Titan stands 21 metres tall and has twelve independent eye weak points. It stomps nearby prey and fires lasers from surviving eyes. Body hits cannot kill it; every eye must be defeated. Defeated eyes close and remain bloodshot. After half its eyes are defeated, the AI Titan starts running; players can run at any time.\n\n\nA winged form stands 2.4 metres tall, with pink skin, a hooked beak and powerful legs. It runs into takeoff and alternates between heavy wingbeats and an almost horizontal glide. During a prey dive, its neck extends forward and its legs stretch out. People can be seized in the beak or lifted by the talons and dropped from height. Against airborne helicopters, the bird grips a reachable skid or hull point and hauls the aircraft down.\n\n\nPart of the Creatures collection.\n\n\nAvailable through Game Master, with player control and separate durability settings for all four forms. Bird groups of 4 and 16 are available. Laser Launch Chance controls how often eligible laser hits give a brief upward ragdoll shove; it defaults to 5%, and 0 disables it. Fire slaps with the humanoids and stomps with the Titan; V fires an eye laser on the larger humanoid or Titan. Bird controls: Space climbs or takes off, C descends, WASD steers, V toggles flight, G grabs or releases, and Fire slaps on the ground or strikes with the legs in flight. Forward + C above 8 metres begins a dive. Flight and grab controls have gamepad bindings.\n\n\nRequires Creature Melee AI 1.8.6.\n\n\nBig thanks to AlienBalien for the custom ragdolling work that informed these creatures. BallienCreatures is shared under the Arma Public License (APL): https://reforger.armaplatform.com/workshop/6534B9CEB6D12EE7-BallienCreatures. Licence: https://www.bohemia.net/en/licenses/arma-public-license.\n\n\nRetargeted slap animations: Zombie_Pack, purchased under the Fab Standard License (https://www.fab.com/eula); compiled embedded game content only. Laser audio: Mixkit's Cinematic laser gun thunder, under the Mixkit Sound Effects Free License (https://mixkit.co/license/#sfxFree). Wing sound design and bird vocals: owner-generated recordings under a paid ElevenLabs plan (https://elevenlabs.io/sound-effects). Complete component notices are included.\n\n\nWorkshop licence: Arma Public License (APL). Incorporated assets retain their original licences and credits; this listing does not grant additional rights to those assets. See the included notices for component terms.",
+  "description": "Eyekin are pale humanoid organisms dominated by a single enlarged eye. Their origin is unknown. Individuals differ in size and iris colour. At close range they use rapid claw strikes; larger individuals can discharge a visibly charged eye beam with an explosive impact. Solid cover blocks the beam.\n\n\nThe Titan stands 21 metres tall and has twelve independent eye weak points. It stomps nearby prey and fires lasers from surviving eyes. Body hits cannot kill it; every eye must be defeated. Defeated eyes close and remain bloodshot. The AI Titan runs to distant prey and walks its final approach until half its eyes are defeated; players can run at any time.\n\n\nA winged form stands 2.4 metres tall, with pink skin, a hooked beak and powerful legs. It runs into takeoff and alternates between heavy wingbeats and an almost horizontal glide. During a prey dive, its neck extends forward and its legs stretch out. People can be seized in the beak or lifted by the talons and dropped from height. Against airborne helicopters, the bird grips a reachable skid or hull point and hauls the aircraft down.\n\n\nPart of the Creatures collection.\n\n\nAvailable through Game Master, with player control and separate durability settings for all four forms. Bird groups of 4 and 16 are available. Laser Launch Chance controls how often eligible laser hits give a brief upward ragdoll shove; it defaults to 5%, and 0 disables it. Fire slaps with the humanoids and stomps with the Titan; V fires an eye laser on the larger humanoid or Titan. Bird controls: Space climbs or takes off, C descends, WASD steers, V toggles flight, G grabs or releases, and Fire slaps on the ground or strikes with the legs in flight. Forward + C above 8 metres begins a dive. Flight and grab controls have gamepad bindings.\n\n\nRequires Creature Melee AI 1.8.0.\n\n\nBig thanks to AlienBalien for the custom ragdolling work that informed these creatures. BallienCreatures is shared under the Arma Public License (APL): https://reforger.armaplatform.com/workshop/6534B9CEB6D12EE7-BallienCreatures. Licence: https://www.bohemia.net/en/licenses/arma-public-license.\n\n\nRetargeted slap animations: Zombie_Pack, purchased under the Fab Standard License (https://www.fab.com/eula); compiled embedded game content only. Laser audio: Mixkit's Cinematic laser gun thunder, under the Mixkit Sound Effects Free License (https://mixkit.co/license/#sfxFree). Wing sound design and bird vocals: owner-generated recordings under a paid ElevenLabs plan (https://elevenlabs.io/sound-effects). Complete component notices are included.\n\n\nWorkshop licence: Arma Public License (APL). Incorporated assets retain their original licences and credits; this listing does not grant additional rights to those assets. See the included notices for component terms.",
   "license": "Arma Public License (APL)",
   "rating": 1,
   "ratingCount": 9,
-  "version": "1.2.20",
-  "sizeBytes": 134916008,
-  "gameVersion": "1.9.0.37",
+  "version": "1.2.21",
+  "sizeBytes": 134916421,
+  "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
-  "updatedAt": "2026-11-22T21:37:34.000Z",
-  "downloads": 8205,
+  "updatedAt": "2026-12-03T07:37:03.000Z",
+  "downloads": 8445,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2062,6 +2080,12 @@
    }
   ],
   "versions": [
+   {
+    "version": "1.2.21",
+    "gameVersion": "1.9.0.42",
+    "createdAt": "2026-12-03T07:30:09.000Z",
+    "size": 134916421
+   },
    {
     "version": "1.2.20",
     "gameVersion": "1.9.0.37",
@@ -2115,20 +2139,14 @@
     "gameVersion": "1.9.0.37",
     "createdAt": "2026-11-13T16:52:22.000Z",
     "size": 116885700
-   },
-   {
-    "version": "1.2.11",
-    "gameVersion": "1.9.0.37",
-    "createdAt": "2026-11-12T19:54:55.000Z",
-    "size": 116884329
    }
   ],
-  "changelog": "1.2.20\n- Lowered 1 m Eyekin melee damage from 20 to 10, slowed melee recovery on both 1 m and 2 m Eyekins, and limited 1 m packs to one active attacker per target so groups take turns instead of stun-locking solo players.\n- Added positional swing and target-acquisition audio on grounded 1 m and 2 m Eyekins.\n- Changed 2 m Eyekin eye lasers to require 2 hits to down a helicopter or destroy a ground vehicle by default (21 m Titan helicopter 1-shot threshold and static Eyekin Spire rules unchanged).",
-  "preview": "https://ar-gcp-cdn.bistudio.com/image/e516/38fbbb22cd0cfddd8f0497e2edaefd80c2bc51078f740b9baea82fd5f721/252017.jpg",
+  "changelog": "1.2.21\n- Rebalanced Eyekin anti-air accuracy and range: lowered Eyekin and Eyekin Spire vehicle engagement range from 400 m to 240 m and raised default hits needed to down a helicopter from 2 to 3.\n- Widened laser aim scatter against helicopters on both Eyekin and Eyekin Spires, stopped Eyekin lasers from re-locking moving helicopters at shot release, slowed Spire eye laser charging (max 2 per cycle, 8-15 s cooldown), and routed Spire helicopter hits through the shared 3-shot damage threshold.\n- Toned down Eyekin Spire creature wave pacing from 4 every 20 s (max 8 alive, 40 per run) to 2 every 25 s (max 5 alive, 20 per run).",
+  "preview": "https://ar-gcp-cdn.bistudio.com/image/680f/f9caff5ecd11444e1c083358e6ef2d6da2bf51478b72ab01bc33423db553/250266.jpg",
   "previewThumbs": [
-   "https://ar-gcp-cdn.bistudio.com/image/7a13/92eea32520b8041063b74a78a64ac436cb8bf7a37e089701a08f0ebeafc5/142790.jpg",
-   "https://ar-gcp-cdn.bistudio.com/image/e741/2e4ecff1db7e6fb1db2dde6d0ece210ef6d7553d8de03f7a2d450f36e53e/44795.jpg",
-   "https://ar-gcp-cdn.bistudio.com/image/1918/94e57bd3cdf2ffeae572d593bc0ec642e9d3de75018385399ea0b6d21f86/13630.jpg"
+   "https://ar-gcp-cdn.bistudio.com/image/2d3c/86c66e5c098cb865062df7483eeaa66c41d9711e6d3124384498030561bb/140798.jpg",
+   "https://ar-gcp-cdn.bistudio.com/image/5856/01c9d6a3500c8eb9bb5d20e26cc713de3be61d5266c9a0b164b7bf921a67/44574.jpg",
+   "https://ar-gcp-cdn.bistudio.com/image/6d9f/1156ed2dc66e9c81a3441b0b219843f6dd73ae00fcf01eb8106fc4bcfd97/13341.jpg"
   ],
   "screenshots": [
    {
@@ -2142,7 +2160,7 @@
    }
   ],
   "workshopUrl": "https://reforger.armaplatform.com/workshop/E1DCD3CAF138441C",
-  "previewFile": "assets/family/E1DCD3CAF138441C_fdb1beeed8.jpg"
+  "previewFile": "assets/family/E1DCD3CAF138441C_e9882fba72.jpg"
  },
  {
   "id": "135E4CF7BBB94766",
@@ -2158,7 +2176,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T17:34:28.000Z",
   "updatedAt": "2026-11-06T16:39:20.000Z",
-  "downloads": 1549,
+  "downloads": 1557,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2218,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 7175,
+  "downloads": 7350,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2331,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 5883,
+  "downloads": 6074,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2484,7 +2502,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T23:43:22.000Z",
   "updatedAt": "2026-11-19T11:32:49.000Z",
-  "downloads": 1317,
+  "downloads": 1323,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2590,7 +2608,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:15:49.000Z",
   "updatedAt": "2026-11-07T16:30:25.000Z",
-  "downloads": 1671,
+  "downloads": 1678,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2668,7 +2686,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:10:30.000Z",
   "updatedAt": "2026-11-13T23:22:44.000Z",
-  "downloads": 1511,
+  "downloads": 1522,
   "tags": [
    "AI",
    "BIGFOOT",
@@ -2839,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 4830,
+  "downloads": 4858,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3028,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-11-27T17:06:48.000Z",
-  "downloads": 78839,
+  "downloads": 79377,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3137,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5467,
+  "downloads": 5487,
   "tags": [
    "AI",
    "REARM",
@@ -3200,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 8645,
+  "downloads": 8751,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
@@ -3279,7 +3297,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-29T16:59:01.000Z",
   "updatedAt": "2026-11-06T16:54:18.000Z",
-  "downloads": 475,
+  "downloads": 476,
   "tags": [
    "BALLISTA",
    "MEDIEVAL",
