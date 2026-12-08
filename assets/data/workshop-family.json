@@ -6,14 +6,14 @@
   "summary": "An optional infection system for Project Outbreak that turns infected into Zombies.",
   "description": "When bitten, infection  develops over time and can spread through coughing. Dedicated medical equipment lets players test for infection before symptoms worsen. Early treatment can clear it. Suppressants only buy time. If an infected character dies, the same body can return as a zombie.\n\nRequires Project Outbreak. Released under the Arma Public License (APL).\n\nFor questions, join the Discord Server: \nhttps://discord.gg/JumfhFujRF",
   "license": "Arma Public License (APL)",
-  "rating": 0.96,
-  "ratingCount": 28,
+  "rating": 0.97,
+  "ratingCount": 29,
   "version": "1.4.9",
   "sizeBytes": 21668682,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 32292,
+  "downloads": 32375,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 18218,
+  "downloads": 18236,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 9791,
+  "downloads": 9799,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -333,7 +333,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 16557,
+  "downloads": 16624,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 20223,
+  "downloads": 20285,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 4235,
+  "downloads": 4252,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -713,7 +713,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T22:12:29.000Z",
   "updatedAt": "2026-12-03T01:07:48.000Z",
-  "downloads": 3989,
+  "downloads": 4028,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -836,7 +836,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T20:52:37.000Z",
   "updatedAt": "2026-11-16T18:48:48.000Z",
-  "downloads": 364,
+  "downloads": 365,
   "tags": [
    "DEADGOGLAND",
    "GOGLAND",
@@ -935,7 +935,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T00:27:06.000Z",
   "updatedAt": "2026-12-03T01:11:36.000Z",
-  "downloads": 285,
+  "downloads": 286,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1033,7 +1033,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T00:46:02.000Z",
   "updatedAt": "2026-11-16T21:10:53.000Z",
-  "downloads": 523,
+  "downloads": 526,
   "tags": [
    "DEADBORDER",
    "MULTIPLAYER",
@@ -1645,7 +1645,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-08T02:57:35.000Z",
   "updatedAt": "2026-11-16T18:45:50.000Z",
-  "downloads": 2094,
+  "downloads": 2096,
   "tags": [
    "GLENWOOD",
    "LIGHT",
@@ -1763,7 +1763,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-11T02:39:49.000Z",
   "updatedAt": "2026-12-02T22:48:18.000Z",
-  "downloads": 328,
+  "downloads": 330,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 7532,
+  "downloads": 7581,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 9370,
+  "downloads": 9428,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2176,7 +2176,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T17:34:28.000Z",
   "updatedAt": "2026-11-06T16:39:20.000Z",
-  "downloads": 1578,
+  "downloads": 1579,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 8099,
+  "downloads": 8146,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2349,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 6881,
+  "downloads": 6932,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2502,7 +2502,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T23:43:22.000Z",
   "updatedAt": "2026-11-19T11:32:49.000Z",
-  "downloads": 1354,
+  "downloads": 1358,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2608,7 +2608,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:15:49.000Z",
   "updatedAt": "2026-11-07T16:30:25.000Z",
-  "downloads": 1718,
+  "downloads": 1720,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2686,7 +2686,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:10:30.000Z",
   "updatedAt": "2026-11-13T23:22:44.000Z",
-  "downloads": 1562,
+  "downloads": 1563,
   "tags": [
    "AI",
    "BIGFOOT",
@@ -2857,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 4935,
+  "downloads": 4942,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-11-27T17:06:48.000Z",
-  "downloads": 81579,
+  "downloads": 81723,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3155,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5569,
+  "downloads": 5576,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 9209,
+  "downloads": 9255,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
@@ -3297,7 +3297,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-29T16:59:01.000Z",
   "updatedAt": "2026-11-06T16:54:18.000Z",
-  "downloads": 487,
+  "downloads": 488,
   "tags": [
    "BALLISTA",
    "MEDIEVAL",
