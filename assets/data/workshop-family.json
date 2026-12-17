@@ -13,7 +13,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 34155,
+  "downloads": 34186,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 18576,
+  "downloads": 18578,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 9974,
+  "downloads": 9976,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -333,7 +333,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 17979,
+  "downloads": 18000,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 21717,
+  "downloads": 21739,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 4839,
+  "downloads": 4854,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -713,7 +713,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T22:12:29.000Z",
   "updatedAt": "2026-12-03T01:07:48.000Z",
-  "downloads": 4676,
+  "downloads": 4679,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -836,7 +836,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T20:52:37.000Z",
   "updatedAt": "2026-11-16T18:48:48.000Z",
-  "downloads": 384,
+  "downloads": 386,
   "tags": [
    "DEADGOGLAND",
    "GOGLAND",
@@ -935,7 +935,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T00:27:06.000Z",
   "updatedAt": "2026-12-03T01:11:36.000Z",
-  "downloads": 301,
+  "downloads": 304,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1248,7 +1248,7 @@
   "gameVersion": "1.8.0.13",
   "createdAt": "2026-09-22T02:24:31.000Z",
   "updatedAt": "2026-10-01T07:14:39.000Z",
-  "downloads": 317,
+  "downloads": 318,
   "tags": [
    "SCENARIOS_MP",
    "SYSTEMS"
@@ -1645,7 +1645,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-08T02:57:35.000Z",
   "updatedAt": "2026-11-16T18:45:50.000Z",
-  "downloads": 2138,
+  "downloads": 2139,
   "tags": [
    "GLENWOOD",
    "LIGHT",
@@ -1763,7 +1763,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-11T02:39:49.000Z",
   "updatedAt": "2026-12-02T22:48:18.000Z",
-  "downloads": 356,
+  "downloads": 357,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 8551,
+  "downloads": 8553,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 10957,
+  "downloads": 10976,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 9072,
+  "downloads": 9077,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2349,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 7931,
+  "downloads": 7936,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2502,7 +2502,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T23:43:22.000Z",
   "updatedAt": "2026-11-19T11:32:49.000Z",
-  "downloads": 1401,
+  "downloads": 1402,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2857,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 5089,
+  "downloads": 5092,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-12-09T10:06:05.000Z",
-  "downloads": 85973,
+  "downloads": 86041,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3155,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5676,
+  "downloads": 5677,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 10001,
+  "downloads": 10009,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
@@ -3297,7 +3297,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-29T16:59:01.000Z",
   "updatedAt": "2026-11-06T16:54:18.000Z",
-  "downloads": 503,
+  "downloads": 504,
   "tags": [
    "BALLISTA",
    "MEDIEVAL",
