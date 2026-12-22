@@ -13,7 +13,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 35065,
+  "downloads": 35105,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 18759,
+  "downloads": 18765,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 10059,
+  "downloads": 10065,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -333,7 +333,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 18714,
+  "downloads": 18745,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 22488,
+  "downloads": 22530,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 5354,
+  "downloads": 5379,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -1248,7 +1248,7 @@
   "gameVersion": "1.8.0.13",
   "createdAt": "2026-09-22T02:24:31.000Z",
   "updatedAt": "2026-10-01T07:14:39.000Z",
-  "downloads": 321,
+  "downloads": 322,
   "tags": [
    "SCENARIOS_MP",
    "SYSTEMS"
@@ -1537,7 +1537,7 @@
    {
     "id": "66D6340C1D565C98",
     "name": "Chungus Core",
-    "version": "1.0.15"
+    "version": "1.0.16"
    },
    {
     "id": "6727292F1032D5D1",
@@ -1862,7 +1862,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T16:56:25.000Z",
   "updatedAt": "2026-11-06T16:31:10.000Z",
-  "downloads": 902,
+  "downloads": 903,
   "tags": [
    "AI",
    "BOSS",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 8660,
+  "downloads": 8665,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 11699,
+  "downloads": 11738,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 9140,
+  "downloads": 9143,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2349,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 8021,
+  "downloads": 8024,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2608,7 +2608,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:15:49.000Z",
   "updatedAt": "2026-11-07T16:30:25.000Z",
-  "downloads": 1796,
+  "downloads": 1797,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2857,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 5170,
+  "downloads": 5173,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-12-09T10:06:05.000Z",
-  "downloads": 87901,
+  "downloads": 87994,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3155,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5734,
+  "downloads": 5737,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 10534,
+  "downloads": 10543,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
@@ -3297,7 +3297,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-29T16:59:01.000Z",
   "updatedAt": "2026-11-06T16:54:18.000Z",
-  "downloads": 511,
+  "downloads": 512,
   "tags": [
    "BALLISTA",
    "MEDIEVAL",
