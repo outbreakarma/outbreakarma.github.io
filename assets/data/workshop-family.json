@@ -13,7 +13,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 35506,
+  "downloads": 35545,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 18833,
+  "downloads": 18838,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 10111,
+  "downloads": 10116,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -327,13 +327,13 @@
   "description": "Adds optional zombie appearance families to Project Outbreak. Install Project Outbreak and its Creature Melee AI dependency first, then Variety.\n\nNew in 1.2.2: Zombie Girl, Romero, Zombie Medic (Chad) and Zombie Worker (Pete). Chad and Pete have corpse skin, glazed eyes and bloodied clothing. Existing military appearances and combat rules are unchanged.\n\nCredits and incorporated asset terms:\n- Studio New Punch: Zombies Pack V4, Zombie Male AAB, Giant Zombie (Nephilim) and Decayed Zombie B, obtained through Fab under the Fab Standard License and adapted for Reforger.\n- AlienBallien (BallienCreatures): native creature ragdoll workflow reference, used under the Arma Public License. Thank you for sharing this approach.\n- Adobe Mixamo: Zombiegirl W Kurniawan, Romero, Chad and Pete, adapted as integrated game characters under the Mixamo terms. These character assets are excluded from the APL grant. Raw downloads, editable scenes, FBX files and authoring textures are not distributed.\n- Bohemia Interactive: Arma Reforger, Enfusion and base-game resources.\n\nWorkshop licence: Arma Public License (APL) for original contributions. Incorporated assets retain their own licences and credits; this listing grants no additional rights to those assets. See THIRD_PARTY_NOTICES.md.",
   "license": "Arma Public License (APL)",
   "rating": 1,
-  "ratingCount": 23,
+  "ratingCount": 24,
   "version": "1.2.8",
   "sizeBytes": 941793645,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 19075,
+  "downloads": 19101,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 22898,
+  "downloads": 22928,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 5585,
+  "downloads": 5606,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -713,7 +713,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T22:12:29.000Z",
   "updatedAt": "2026-12-03T01:07:48.000Z",
-  "downloads": 4755,
+  "downloads": 4757,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1248,7 +1248,7 @@
   "gameVersion": "1.8.0.13",
   "createdAt": "2026-09-22T02:24:31.000Z",
   "updatedAt": "2026-10-01T07:14:39.000Z",
-  "downloads": 326,
+  "downloads": 327,
   "tags": [
    "SCENARIOS_MP",
    "SYSTEMS"
@@ -1645,7 +1645,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-08T02:57:35.000Z",
   "updatedAt": "2026-11-16T18:45:50.000Z",
-  "downloads": 2165,
+  "downloads": 2167,
   "tags": [
    "GLENWOOD",
    "LIGHT",
@@ -1763,7 +1763,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-11T02:39:49.000Z",
   "updatedAt": "2026-12-02T22:48:18.000Z",
-  "downloads": 365,
+  "downloads": 366,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 8709,
+  "downloads": 8710,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 12055,
+  "downloads": 12104,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2176,7 +2176,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T17:34:28.000Z",
   "updatedAt": "2026-11-06T16:39:20.000Z",
-  "downloads": 1685,
+  "downloads": 1686,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 9164,
+  "downloads": 9167,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2349,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 8053,
+  "downloads": 8057,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2686,7 +2686,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:10:30.000Z",
   "updatedAt": "2026-11-13T23:22:44.000Z",
-  "downloads": 1646,
+  "downloads": 1648,
   "tags": [
    "AI",
    "BIGFOOT",
@@ -2857,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 5208,
+  "downloads": 5209,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-12-09T10:06:05.000Z",
-  "downloads": 88881,
+  "downloads": 88986,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3155,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5767,
+  "downloads": 5773,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 10779,
+  "downloads": 10797,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
