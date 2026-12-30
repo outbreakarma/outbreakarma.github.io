@@ -13,7 +13,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 36561,
+  "downloads": 36610,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 19071,
+  "downloads": 19081,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 10276,
+  "downloads": 10283,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -333,7 +333,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 19813,
+  "downloads": 19864,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 23719,
+  "downloads": 23771,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 5922,
+  "downloads": 5940,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 8782,
+  "downloads": 8784,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 12465,
+  "downloads": 12469,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2176,7 +2176,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T17:34:28.000Z",
   "updatedAt": "2026-11-06T16:39:20.000Z",
-  "downloads": 1728,
+  "downloads": 1729,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 9223,
+  "downloads": 9225,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2349,7 +2349,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 8115,
+  "downloads": 8117,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2502,7 +2502,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T23:43:22.000Z",
   "updatedAt": "2026-11-19T11:32:49.000Z",
-  "downloads": 1457,
+  "downloads": 1458,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2602,13 +2602,13 @@
   "description": "Deep claw marks and a low, steady growl often give the first warning. A Werewolf can remain upright while watching a clearing, then drop onto all fours as it closes the distance. When it rises again, its long arms reach well beyond the muzzle.\n\n\nGrey, Brown, Dark and Ice appearances bring the same creature to woodland, ruined settlements and colder landscapes. Game Masters can place them together or choose the fur that fits their scene.\n\n\nPart of the Creatures collection.\n\n\nRequires Creature Melee AI. Arma Reforger supplies the base game.\n\n\nBig thanks to AlienBalien for the native creature ragdoll workflow reference in BallienCreatures: https://reforger.armaplatform.com/workshop/6534B9CEB6D12EE7-BallienCreatures. Arma Public License: https://www.bohemia.net/en/licenses/arma-public-license.\n\n\nModel, textures and source animations: Werewolf by Lilpupinduy, acquired under the Fab Standard License. https://www.fab.com/listings/e6d3f2fc-f64d-418b-b41d-1f8808be3f21 and https://www.fab.com/eula. Native conversion, fitted animation derivatives and creature integration by Project Outbreak. Shared compiled claw animations are supplied through Creature Melee AI. Editable source assets and standalone asset redistribution are excluded.\n\n\nAnimal vocals by Atelier Magicae. Wolf howl by NaturesTemper, licensed CC0: https://freesound.org/people/NaturesTemper/sounds/398430/ and https://creativecommons.org/publicdomain/zero/1.0/. Incorporated under their separate component terms.\n\n\nWorkshop licence: Arma Public License (APL). Incorporated art, animations and audio retain their applicable component terms; this listing does not grant additional rights to those assets. Complete notices are included.",
   "license": "Arma Public License (APL)",
   "rating": 1,
-  "ratingCount": 8,
+  "ratingCount": 9,
   "version": "0.1.5",
   "sizeBytes": 24237253,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:15:49.000Z",
   "updatedAt": "2026-11-07T16:30:25.000Z",
-  "downloads": 1840,
+  "downloads": 1841,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2686,7 +2686,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:10:30.000Z",
   "updatedAt": "2026-11-13T23:22:44.000Z",
-  "downloads": 1679,
+  "downloads": 1680,
   "tags": [
    "AI",
    "BIGFOOT",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-12-09T10:06:05.000Z",
-  "downloads": 91122,
+  "downloads": 91233,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3149,13 +3149,13 @@
   "description": "AI Rearm allows infantry AI to find more ammunition when their usable reserve runs low. It runs on the server and does not replace your scenario, game mode, faction, character prefabs, AI configuration, or group waypoints.\n\nWhen a compatible soldier needs ammunition, AI Rearm can use three routes.\n\n1. SQUAD SHARING\n\nA safe, available AI squadmate can share compatible spare magazines through Reforger's physical drop-and-pickup behavior. AI Rearm protects the donor's reserve and confirms that the requester received usable ammunition.\n\n2. DEAD-BODY RECOVERY\n\nThe AI can move to an allowed dead character and recover compatible magazines that still contain ammunition. The default policy uses friendly AI bodies only. Mission settings can also permit enemy, neutral, and dead player bodies. Incapacitated or revivable characters are never used as sources.\n\n3. ARSENAL REARMING\n\nThe AI can find an enabled friendly or neutral arsenal, travel to it, and acquire a compatible magazine. Mission authors can use normal supply costs or make AI arsenal ammunition free. Arsenal access, item compatibility, stock, and inventory capacity are checked in both modes.\n\nCUSTOM CONTENT SUPPORT\n\nAI Rearm reads active weapons, magazine wells, inventory items, arsenal entries, and faction relationships at runtime. It has no faction-specific weapon table or magazine list.\n\nThe addon depends only on Arma Reforger. Compatibility has also been demonstrated with Bundeswehr Mod riflemen, G36 magazines, and arsenals without a Bundeswehr-specific adapter.\n\nMISSION SETTINGS\n\nThe optional AI Rearm Mission Settings object is available in Game Master's Systems browser. Place one control box to configure:\n\n- master enable or disable;\n- automatic or custom low-ammo thresholds;\n- automatic or custom target reserves;\n- squad sharing, body recovery, and arsenal routes;\n- friendly-AI-only or any-dead-body recovery;\n- normal supply charging or free AI arsenal ammunition;\n- body and arsenal search distances;\n- `SAFE`-only or `SAFE` and `VIGILANT` operation;\n- the ammunition reserve a donor must keep after sharing.\n\nThe controller is optional. Without one, AI Rearm uses its automatic weapon-based defaults. Mission authors can also place `Prefabs/Systems/AIRearm/AIR_AIRearmMissionSettings.et` in Workbench and edit the component values directly.\n\nINSTALLATION\n\nEnable AI Rearm for the scenario or server. Multiplayer servers must load the addon. No `SystemSettings` or scenario-prefab edit is required.\n\nCOMPATIBILITY\n\nAI Rearm is designed for infantry AI and additive mods that use Reforger's standard AI, weapon, magazine, inventory, faction, and arsenal systems.\n\nIt does not manage player-controlled characters, wildlife, inactive AI, vehicle or turret ammunition, disposable weapons, virtual ammunition systems, custom AI replacements, or arsenal and currency systems that bypass the standard interfaces. Those systems may need a separate integration. Testing the intended mod combination before deployment is recommended.",
   "license": "Arma Public License (APL)",
   "rating": 1,
-  "ratingCount": 26,
+  "ratingCount": 27,
   "version": "1.0.2",
   "sizeBytes": 331734,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5826,
+  "downloads": 5829,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 11537,
+  "downloads": 11564,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
@@ -3297,7 +3297,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-29T16:59:01.000Z",
   "updatedAt": "2026-11-06T16:54:18.000Z",
-  "downloads": 625,
+  "downloads": 626,
   "tags": [
    "BALLISTA",
    "MEDIEVAL",
