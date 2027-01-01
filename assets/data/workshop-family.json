@@ -7,13 +7,13 @@
   "description": "When bitten, infection  develops over time and can spread through coughing. Dedicated medical equipment lets players test for infection before symptoms worsen. Early treatment can clear it. Suppressants only buy time. If an infected character dies, the same body can return as a zombie.\n\nRequires Project Outbreak. Released under the Arma Public License (APL).\n\nFor questions, join the Discord Server: \nhttps://discord.gg/JumfhFujRF",
   "license": "Arma Public License (APL)",
   "rating": 0.97,
-  "ratingCount": 33,
+  "ratingCount": 34,
   "version": "1.4.9",
   "sizeBytes": 21668682,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:29:18.000Z",
   "updatedAt": "2026-11-17T01:33:23.000Z",
-  "downloads": 37097,
+  "downloads": 37209,
   "tags": [
    "INFECTION",
    "OUTBREAK",
@@ -119,7 +119,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:31:09.000Z",
   "updatedAt": "2026-11-06T16:43:53.000Z",
-  "downloads": 19218,
+  "downloads": 19232,
   "tags": [
    "OUTBREAK",
    "SYSTEMS",
@@ -224,7 +224,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-30T18:27:33.000Z",
   "updatedAt": "2026-11-06T16:44:40.000Z",
-  "downloads": 10384,
+  "downloads": 10397,
   "tags": [
    "GADGETS",
    "OUTBREAK",
@@ -327,13 +327,13 @@
   "description": "Adds optional zombie appearance families to Project Outbreak. Install Project Outbreak and its Creature Melee AI dependency first, then Variety.\n\nNew in 1.2.2: Zombie Girl, Romero, Zombie Medic (Chad) and Zombie Worker (Pete). Chad and Pete have corpse skin, glazed eyes and bloodied clothing. Existing military appearances and combat rules are unchanged.\n\nCredits and incorporated asset terms:\n- Studio New Punch: Zombies Pack V4, Zombie Male AAB, Giant Zombie (Nephilim) and Decayed Zombie B, obtained through Fab under the Fab Standard License and adapted for Reforger.\n- AlienBallien (BallienCreatures): native creature ragdoll workflow reference, used under the Arma Public License. Thank you for sharing this approach.\n- Adobe Mixamo: Zombiegirl W Kurniawan, Romero, Chad and Pete, adapted as integrated game characters under the Mixamo terms. These character assets are excluded from the APL grant. Raw downloads, editable scenes, FBX files and authoring textures are not distributed.\n- Bohemia Interactive: Arma Reforger, Enfusion and base-game resources.\n\nWorkshop licence: Arma Public License (APL) for original contributions. Incorporated assets retain their own licences and credits; this listing grants no additional rights to those assets. See THIRD_PARTY_NOTICES.md.",
   "license": "Arma Public License (APL)",
   "rating": 1,
-  "ratingCount": 25,
+  "ratingCount": 26,
   "version": "1.2.8",
   "sizeBytes": 941793645,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:27:42.000Z",
   "updatedAt": "2026-11-23T07:27:36.000Z",
-  "downloads": 20253,
+  "downloads": 20328,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -468,7 +468,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-09-27T03:41:17.000Z",
   "updatedAt": "2026-11-17T17:10:32.000Z",
-  "downloads": 24202,
+  "downloads": 24273,
   "tags": [
    "CHARACTERS",
    "OUTBREAK",
@@ -595,7 +595,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-15T22:08:03.000Z",
   "updatedAt": "2026-11-24T03:55:26.000Z",
-  "downloads": 6101,
+  "downloads": 6133,
   "tags": [
    "EVERDEAD",
    "EVERON",
@@ -713,7 +713,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-11-15T22:12:29.000Z",
   "updatedAt": "2026-12-03T01:07:48.000Z",
-  "downloads": 4808,
+  "downloads": 4809,
   "tags": [
    "CHARACTERS",
    "CREATURES",
@@ -836,7 +836,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T20:52:37.000Z",
   "updatedAt": "2026-11-16T18:48:48.000Z",
-  "downloads": 405,
+  "downloads": 406,
   "tags": [
    "DEADGOGLAND",
    "GOGLAND",
@@ -1033,7 +1033,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-11-14T00:46:02.000Z",
   "updatedAt": "2026-11-16T21:10:53.000Z",
-  "downloads": 601,
+  "downloads": 605,
   "tags": [
    "DEADBORDER",
    "MULTIPLAYER",
@@ -1248,7 +1248,7 @@
   "gameVersion": "1.8.0.13",
   "createdAt": "2026-09-22T02:24:31.000Z",
   "updatedAt": "2026-10-01T07:14:39.000Z",
-  "downloads": 332,
+  "downloads": 333,
   "tags": [
    "SCENARIOS_MP",
    "SYSTEMS"
@@ -1645,7 +1645,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-08T02:57:35.000Z",
   "updatedAt": "2026-11-16T18:45:50.000Z",
-  "downloads": 2209,
+  "downloads": 2210,
   "tags": [
    "GLENWOOD",
    "LIGHT",
@@ -1952,7 +1952,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-02T05:03:39.000Z",
   "updatedAt": "2026-11-15T12:27:23.000Z",
-  "downloads": 8816,
+  "downloads": 8821,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2064,7 +2064,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-10-03T17:41:42.000Z",
   "updatedAt": "2026-12-03T07:37:03.000Z",
-  "downloads": 12528,
+  "downloads": 12535,
   "tags": [
    "ALIEN",
    "CHARACTERS",
@@ -2176,7 +2176,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-06T17:34:28.000Z",
   "updatedAt": "2026-11-06T16:39:20.000Z",
-  "downloads": 1734,
+  "downloads": 1736,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2236,7 +2236,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-09T13:22:19.000Z",
   "updatedAt": "2026-11-17T18:21:32.000Z",
-  "downloads": 9254,
+  "downloads": 9258,
   "tags": [
    "CHARACTERS",
    "CMAI",
@@ -2343,13 +2343,13 @@
   "description": "A figure roughly twenty-one metres tall has been observed beyond the edge of illuminated ground. Four lamps rise from long, flexible stalks above a body threaded with dark cables and unfamiliar flesh. Their beams search for living humans.\n\n\nWhen the lamps gather on a target, their light turns red. A deep warning precedes its advance. Witnesses describe heavy impacts beneath its feet and a sudden close-range strike after the warning ends.\n\n\nPart of the Creatures collection.\n\n\nModel created with Tripo3D. Sounds by Elevenlabls.\n\n\nBig thanks to AlienBalien for the custom ragdolling work in BallienCreatures, used as a workflow reference: https://reforger.armaplatform.com/workshop/6534B9CEB6D12EE7-BallienCreatures. Reference licence: Arma Public License, https://www.bohemia.net/en/licenses/arma-public-license. Kraken was consulted for its serial bone-chain structure; its artwork is not included.\n\n\nCreature Melee AI is by Project Outbreak and retains its credit to Sanxisan's Melee Combat Extended work: https://reforger.armaplatform.com/workshop/6595113A3678CF5D-MeleeCombatExtended. The fitted stomps reference the shared CMAI animation bank under its component terms. Arma Reforger, Enfusion and base-game resources are by Bohemia Interactive.\n\n\nWorkshop licence: Arma Public License (APL). Incorporated assets retain their component terms and credits; this listing grants no additional rights to those assets. See the included license.txt and THIRD_PARTY_NOTICES.md.",
   "license": "Arma Public License (APL)",
   "rating": 1,
-  "ratingCount": 9,
+  "ratingCount": 10,
   "version": "0.1.10",
   "sizeBytes": 68088805,
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T10:13:41.000Z",
   "updatedAt": "2026-11-22T21:40:32.000Z",
-  "downloads": 8142,
+  "downloads": 8147,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2502,7 +2502,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-15T23:43:22.000Z",
   "updatedAt": "2026-11-19T11:32:49.000Z",
-  "downloads": 1461,
+  "downloads": 1463,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2608,7 +2608,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-16T11:15:49.000Z",
   "updatedAt": "2026-11-07T16:30:25.000Z",
-  "downloads": 1851,
+  "downloads": 1852,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -2857,7 +2857,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-21T23:41:12.000Z",
   "updatedAt": "2026-11-26T15:55:23.000Z",
-  "downloads": 5295,
+  "downloads": 5296,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3046,7 +3046,7 @@
   "gameVersion": "1.9.0.42",
   "createdAt": "2026-08-30T18:18:07.000Z",
   "updatedAt": "2026-12-09T10:06:05.000Z",
-  "downloads": 92242,
+  "downloads": 92451,
   "tags": [
    "AI",
    "CHARACTERS",
@@ -3155,7 +3155,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-08-09T15:04:29.000Z",
   "updatedAt": "2026-11-06T18:29:09.000Z",
-  "downloads": 5865,
+  "downloads": 5870,
   "tags": [
    "AI",
    "REARM",
@@ -3218,7 +3218,7 @@
   "gameVersion": "1.9.0.37",
   "createdAt": "2026-10-07T09:20:39.000Z",
   "updatedAt": "2026-11-06T17:05:17.000Z",
-  "downloads": 11844,
+  "downloads": 11886,
   "tags": [
    "CROSSBOW",
    "GAMEMASTER",
